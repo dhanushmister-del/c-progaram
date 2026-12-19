@@ -7,9 +7,9 @@ int main()
     printf("Enter two numbers: ");
     scanf("%d %d", &a, &b);
 
-    sum = a + b;
+    sum = a - b;
 
-    printf("Addition = %d", sum);
+    printf("subtraction = %d", sub);
 
     return 0;
 }
